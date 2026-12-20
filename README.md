@@ -21,7 +21,7 @@ The dependency-free package-lock.json supports Cloudflare's npm ci install step.
 
 ## Content
 
-Edit index.html and the corresponding page under projecten/ or producten/. Include only verified work. Noobcore and Boeren Gezelligheid are completed websites under ongoing management; invoicing is a working custom basis, with no public download. Other products must be verified before listing. The project name graphics are typographic covers, not website screenshots. Replace them with approved current screenshots when available.
+Edit index.html and the corresponding page under projecten/ or producten/. Include only verified work. Noobcore and Boeren Gezelligheid are completed websites under ongoing management; custom tools are presented as made-to-measure work, with invoicing as an earlier example and no public download. Other products must be verified before listing. The layout leads with personal copy and project descriptions. Add approved current screenshots when available.
 
 ## Release checklist
 
