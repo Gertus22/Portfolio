@@ -6,7 +6,7 @@ De branch `feature/contact-qr` is bedoeld voor lokale beoordeling en mag niet wo
 
 `npm run build`, daarna `python -m http.server 8080 --directory dist`. Open `http://localhost:8080/contact.html` voor de contactkaart.
 
-De bestaande QR verwijst naar de huidige homepage met `#contact`; het contactgedeelte linkt na publicatie naar de nieuwe kaart. De kaart bevat uitsluitend reeds openbare naam, bedrijfsnaam, website en LinkedIn. Zakelijk telefoonnummer en e-mailadres ontbreken bewust.
+De bestaande QR verwijst naar de huidige homepage met `#contact`; het contactgedeelte linkt na publicatie naar de nieuwe kaart. De kaart bevat de naam, bedrijfsnaam, website, LinkedIn en het opgegeven zakelijke e-mailadres GertusBuilds@gmail.com. Het telefoonnummer ontbreekt bewust. Voeg na ontvangst van een zakelijk nummer uitsluitend een WhatsApp-link toe; geen belknop, tel:-link of TEL-veld in de vCard. Vermeld het nummer niet afzonderlijk op de website. Let op: een WhatsApp-link bevat het nummer en maakt het zichtbaar voor de ontvanger.
 
 ## Publicatie (alleen na akkoord)
 
